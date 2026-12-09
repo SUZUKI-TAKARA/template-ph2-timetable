@@ -38,6 +38,7 @@ AND 4 >= day
 ORDER BY day, period;
 
 -- 区画6：担当教員が未定の授業（科目コードの順）
-SELECT code , name
+SELECT code, name
 FROM courses
-WHERE teacher IS NULL;
+WHERE teacher IS NULL
+ORDER BY code ASC;
